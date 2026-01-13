@@ -27,6 +27,26 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <header>
+    <h1>Productivity Hub</h1>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="/">Dashboard</a></li>
+      <li><a href="/tasks">Tasks</a></li>
+      <li><a href="/habits">Habits</a></li>
+      <li><a href="/analytics">Analytics</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    {children}
+  </main>
+
+  <footer>
+    <p>© 2026 Productivity Hub</p>
+  </footer>
         {children}
       </body>
     </html>
